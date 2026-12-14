@@ -1,30 +1,18 @@
-# 👋 Hello! I'm Michael
+# 👋 Hello! I'm Lucas
 
-I'm a **13-year-old developer** passionate about building websites and crafting custom APIs from scratch. I love turning ideas into working code and exploring the endless possibilities of programming.
+I'm a **14-year-old developer** passionate about building websites and crafting custom APIs from scratch. I love turning ideas into working code and exploring the endless possibilities of programming.
 
-[![Discord](https://img.shields.io/badge/Discord-clearlymichaell-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/clearlymichaell)
 
 ---
 
 ## 🚀 About Me
 
-- 🎨 Passionate about **web development** and **custom-built APIs**
-- ⚡ I prefer building things **natively** — no shortcuts, just pure code
-- 🧠 Always learning and experimenting with new technologies
-- 💬 Feel free to reach out on **Discord**!
+- Im a great developer :)
 
 ---
 
-## 🖥️ Contributions
 
-Contributor @ Planetary Orbit
-Executive @ Delivr
-Executive @ Boostify
-Managing Director @ Team Personi Bot
-
----
-
-## 🛠️ Tech Stack
+## Stack
 
 ### Languages & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -36,24 +24,12 @@ Managing Director @ Team Personi Bot
 ### Currently Exploring
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## 📊 GitHub Stats
+## Contact me.
 
-![Michael's GitHub Stats](https://github-readme-stats.vercel.app/api?username=michaelscriptss&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=michaelscriptss&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📫 Connect With Me
-
-[![Discord](https://img.shields.io/badge/Discord-sittinginthefrontseat-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/sittinginthefrontseat)
+[![Discord](https://img.shields.io/badge/Discord-ykitzlucas.07-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/ykitzlucas.07)
+📫 contact@arckey.xyz
 
 ---
-
-> *"Code is like humor. When you have to explain it, it's bad."* — Cory House
-
-⭐️ **Thanks for stopping by!**
