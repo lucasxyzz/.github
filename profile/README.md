@@ -30,6 +30,6 @@ I'm a developer passionate about building websites and crafting custom APIs from
 ## Contact me.
 
 [![Discord](https://img.shields.io/badge/Discord-ykitzlucas.07-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/ykitzlucas.07)
-[![Email Me](https://img.shields.io/badge/Email%20Me?color=151515&link=mailto%3Acontact%40arckey.xyz)
+[![Email Me](https://img.shields.io/badge/Email%20Me-151515?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@arckey.xyz)
 
 ---
