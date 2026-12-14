@@ -1,6 +1,6 @@
 # 👋 Hello! I'm Lucas
 
-I'm a **14-year-old developer** passionate about building websites and crafting custom APIs from scratch. I love turning ideas into working code and exploring the endless possibilities of programming.
+I'm a developer passionate about building websites and crafting custom APIs from scratch.
 
 
 ---
